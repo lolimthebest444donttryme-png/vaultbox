@@ -1,0 +1,6 @@
+config.json
+vault_data/
+notes_data/
+__pycache__/
+*.pyc
+.env

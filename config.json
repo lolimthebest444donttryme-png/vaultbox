@@ -1,0 +1,14 @@
+{
+  "email": "lolimthebest444donttryme@gmail.com",
+  "pw_hash": "d8444b12a4e1d6b7871e13adc1e28c60a8a15f7128a8966bec68df39dc009735",
+  "pw_salt": "d4a193ea28de34f50c8d7ca39690af64",
+  "fernet_salt": "yyM2eTJPuf33gqYAMj2Tow==",
+  "key_hash": "fecac1a747eb125c5904d7eb90959cf67d5a61eccaee302666430d482fb0cb88",
+  "key_expires": "2026-04-27T16:00:10.529718",
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "user": "lolimthebest444donttryme@gmail.com",
+    "password": "riawtofluummzwcv"
+  }
+}
